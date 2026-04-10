@@ -1,0 +1,23 @@
+{
+  "name": "EasyBites Meal Planner",
+  "short_name": "EasyBites",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#ea580c",
+  "description": "AI-powered progressive meal planner.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23ea580c%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><path d=%22M17 21v-4a2 2 0 0 0-2-2h-6a2 2 0 0 0-2 2v4%22/><path d=%22M12 15v-4%22/><path d=%22M12 11V7%22/><path d=%22M12 7a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v4%22/><path d=%22M12 7a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v4%22/><path d=%22M12 15a2 2 0 0 1-2-2v-2%22/><path d=%22M12 15a2 2 0 0 0 2-2v-2%22/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23ea580c%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><path d=%22M17 21v-4a2 2 0 0 0-2-2h-6a2 2 0 0 0-2 2v4%22/><path d=%22M12 15v-4%22/><path d=%22M12 11V7%22/><path d=%22M12 7a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v4%22/><path d=%22M12 7a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v4%22/><path d=%22M12 15a2 2 0 0 1-2-2v-2%22/><path d=%22M12 15a2 2 0 0 0 2-2v-2%22/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
